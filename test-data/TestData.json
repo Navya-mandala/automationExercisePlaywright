@@ -1,0 +1,34 @@
+{
+  "registerUser": {
+    "name": "Navya",
+    "email": "navya123467fjffhjfhjhj8@test.com",
+    "password": "Test@123",
+    "firstName": "Navya",
+    "lastName": "Mandala",
+    "address": "Hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "zipcode": "500001",
+    "mobile": "9876543210"
+  },
+  
+  "validUser": {
+    "email": "navya1234@test.com",
+    "password": "Test@123"
+  },
+
+  
+  "invalidUser": {
+    "email": "wrong@test.com",
+    "password": "wrong123"
+  },
+
+  "product": {
+    "searchItem": "Dress"
+    
+  }
+
+
+}
+
+
