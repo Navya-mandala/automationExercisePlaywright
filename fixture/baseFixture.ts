@@ -8,6 +8,7 @@ import AddToCard from '../pages/AddTocard';
 import RemoveProduct from '../pages/RemoveProduct';
 import SetQuantity from '../pages/setQuantity';
 import Payment from '../pages/payment';
+import contact from '../pages/contact';
 
 
 type MyFixtures = {
@@ -20,6 +21,7 @@ type MyFixtures = {
     setQuantity: SetQuantity;
     userData: typeof TestData;
     payment: Payment;
+    contactUs:contact;
 }
 export const test = base.extend<MyFixtures>({
     homePage: async ({ page }, use) => {
@@ -57,7 +59,11 @@ export const test = base.extend<MyFixtures>({
     payment: async ({ page }, use) => {
         const payment = new Payment(page);
         await use(payment);
-    }   
-    
+    }, 
+    contactUs:async({page},use)=>{
+        const contactUs=new contact(page);
+        await use(contactUs)
+
+    }
 });
 export { expect } from '@playwright/test';
